@@ -75,16 +75,10 @@
 
   /* Load more projects */
   const loadMore = $('#loadMore');
-  loadMore.addEventListener('click', () => {
+  loadMore?.addEventListener('click', () => {
     $$('.project.extra').forEach(card => { card.hidden = false; });
     observeReveals();
     loadMore.style.display = 'none';
-  });
-
-  /* CV button (placeholder) */
-  $('#cvBtn').addEventListener('click', (e) => {
-    e.preventDefault();
-    alert('Add your CV file link here (e.g. href="cv.pdf" download).');
   });
 
   /* Contact form validation + fake submit */

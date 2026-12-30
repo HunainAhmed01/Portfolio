@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>All Projects — Hunain Ahmed</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="index.html#top" class="logo">HUNAIN AHMED</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#about">SELF</a>
+      <a href="index.html#projects">PROJECTS</a>
+      <a href="index.html#skills">SKILLS</a>
+    </nav>
+    <a href="index.html#contact" class="pill-btn">HIRE ME</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main class="pg"><section class="projects"><span class="chip small">ALL PROJECTS</span><h1 class="section-title">All Projects</h1><p class="section-sub">UI design, product design and research work.</p><div class="tabs"><button data-f="">All</button><button data-f="ui">UI Design</button><button data-f="product">Product Design</button><button data-f="research">Research</button><button data-f="concept">Concept</button></div><div class="project-grid"><article class="card project wide" data-c="ui research"><div class="thumb"><img src="assets/TurkBuilders.png" alt="TurkBuilder’s" loading="lazy"></div><div class="card-body"><div class="badges"><span>WEBSITE</span><span>CLIENT</span></div><h3>TurkBuilder’s</h3><p>A luxury real-estate website for a client.</p><a href="project-TurkBuilders.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui research"><div class="thumb"><img src="assets/weightlifting.webp" alt="Pakistan Masters Weightlifting" loading="lazy"></div><div class="card-body"><div class="badges"><span>WEBSITE</span><span>CLIENT</span></div><h3>Pakistan Masters Weightlifting</h3><p>The official association website, designed and built on WordPress.</p><a href="project-weightlifting.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/swapkaro.webp" alt="SwapKaro" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI/UX</span><span>WEB PLATFORM</span></div><h3>SwapKaro</h3><p>A peer-to-peer platform for swapping items you no longer use.</p><a href="project-swapkaro.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/reelpulse.webp" alt="ReelPulse" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI/UX</span><span>DASHBOARD</span></div><h3>ReelPulse</h3><p>A creator dashboard for football reels and their performance.</p><a href="project-reelpulse.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/cinevalut.png" alt="CineValut Streaming Platform" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI/UX</span><span>MOBILE APP</span></div><h3>CineValut Streaming Platform</h3><p>Effortless discovery and seamless playback.</p><a href="project-cinevalut.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/rasta.png" alt="Rasta — Transport App" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI/UX</span><span>MOBILE APP</span></div><h3>Rasta — Transport App</h3><p>Transit tracking, ride booking and safer trip sharing for Karachi and Lahore.</p><a href="project-rasta.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/studybuddy.webp" alt="Study Buddy App" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI DESIGN</span><span>MOBILE APP</span></div><h3>Study Buddy App</h3><p>A calm study app for notes, quizzes and flashcards.</p><a href="project-studybuddy.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+<article class="card project" data-c="ui product research"><div class="thumb"><img src="assets/nexora.webp" alt="Nexora" loading="lazy"></div><div class="card-body"><div class="badges"><span>UI DESIGN</span><span>MOBILE APP</span></div><h3>Nexora</h3><p>Gaming cafe bookings in Karachi.</p><a href="project-nexora.html" class="link">VIEW CASE STUDY <b>›</b></a></div></article>
+</div></section><script>document.querySelectorAll('.tabs button').forEach((b,i)=>{if(!i)b.className='on';b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.className=x==b?'on':'');document.querySelectorAll('[data-c]').forEach(c=>c.hidden=!!b.dataset.f&&!c.dataset.c.split(' ').includes(b.dataset.f))}})</script></main>
+<!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-cta">
+        <span class="chip tiny">CONTACT US</span>
+        <h2>Let's Discuss Your<br />Vision. With Us</h2>
+        <a href="index.html#contact" class="outline-btn left">Schedule a call now →</a>
+        <small class="or">OR EMAIL US AT</small>
+        <button class="copy-mail" id="copyMail">ahmedhunain913@gmail.com <span>⧉</span></button>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h5>QUICK LINKS</h5>
+          <a href="index.html#top">Home</a>
+          <a href="index.html#projects">Case Studies</a>
+          <a href="index.html#projects">Gallery</a>
+          <a href="index.html#">Blogs</a>
+          <a href="index.html#about">About Me</a>
+        </div>
+        <div>
+          <h5>INFORMATION</h5>
+          <a href="index.html#">Terms of Service</a>
+          <a href="index.html#">Privacy Policy</a>
+          <a href="index.html#">Cookies Settings</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <small>© HUNAINAHMED 2026. ALL RIGHTS RESERVED.</small>
+      <div class="socials sm"><a href="https://github.com/HunainAhmed01" target="_blank" rel="noopener" aria-label="GitHub">GH</a><a href="https://www.linkedin.com/in/hunain-ahmed03/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a href="https://www.instagram.com/hunainmemon0" target="_blank" rel="noopener" aria-label="Instagram">IG</a><a href="https://www.behance.net/hunainahmed0" target="_blank" rel="noopener" aria-label="Behance">Bē</a></div>
+    </div>
+  </footer>
+
+  <script>burger.onclick=()=>navLinks.classList.toggle('open');copyMail.onclick=()=>navigator.clipboard.writeText('ahmedhunain913@gmail.com')</script></body></html>
